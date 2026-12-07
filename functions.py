@@ -332,7 +332,7 @@ def operations(lesson3):
             print("\tprint(num1 * num2)\t<------Multiply The Two Numbers")
             print("\tprint(num1 / num2)\t<------Divide The Two Numbers")
             print("\tprint(num1 // num2)\t <-----Divide Two Numbers And Get The Whole Number (Without The Reminder")
-            print("\tprint(num1 % num2)\t\<------Get The Remainder")
+            print("\tprint(num1 % num2)\t<------Get The Remainder")
             print("\tprint(num1 ** num2)\t<------Raise The First Number To The Power Of The Second Number")
 
             print("\nOutput:")
